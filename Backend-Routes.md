@@ -18,8 +18,8 @@
 
 * POST api/notes
   * Creates a new note
-* PUT api/notes
-  * Edit notes
+* PUT api/notes/{id}
+  * Edit a particular note
 * DELETE api/notes/{id}
   * Deletes a particular note based on an id
 
