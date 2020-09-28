@@ -18,6 +18,8 @@
 
 * POST api/notes
   * Creates a new note
+* PUT api/notes
+  * Edit notes
 * DELETE api/notes/{id}
   * Deletes a particular note based on an id
 
@@ -26,7 +28,7 @@
 * GET api/notebooks
   * Returns all of the notebooks associated with a particular user
 * GET api/notebooks/{id}
-  * Returns a particular notebook based on id
+  * Returns a particular notebook and its notes based on id
 * POST api/notebooks
   * Creates a new notebook
 * DELETE api/notebooks/{id}
