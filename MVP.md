@@ -34,3 +34,5 @@
 * Users can define and add tags to any note (a tag is like a topic/category).
 * Users can view a list of all their tags; selecting a tag from the list will display a list of all notes with that tag.
 ### A Production README (xx/xx/20, 0.5 days)
+## Bonus
+### Search by owner title text
