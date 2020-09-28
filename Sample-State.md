@@ -1,11 +1,7 @@
 ## Sample State:
 
     session: {
-              1: {
-                 id: 1,
-                 username: justin.meyer,
-                 email: justin.meyer@appacademy.io
-                 }
+              user_id: 1
               },
     entities: {
         users: {
