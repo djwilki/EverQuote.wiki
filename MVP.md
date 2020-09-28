@@ -26,6 +26,7 @@
 * Every note has a rich-text editor used to specify its content.
 * The text editor allows users to format notes with, but not limited to:
     * Heading levels (large, medium, small, normal)
+        *Todo: clarify what these levels are
     * Font size (increments between 8 and 96 pixels)
     * Font weight (normal or bold)
     * Font style (normal or italic)
