@@ -26,6 +26,7 @@
 |:-:|:-:|:-:|
 |id   | integer  | primary key, not null  |
 | title  | string  | not null  |
+| isDefault  | boolean  | not null  |
 | userId  | integer  | foreign key: Users, not null  |
 
 ## Tags
