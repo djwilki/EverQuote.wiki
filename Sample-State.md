@@ -53,5 +53,22 @@
                       notebookId: 3,
                       tags: [3]
                       }
+                 },
+        tags: {
+              1: {
+                 id: 1,
+                 name: "App Academy",
+                 user_id: 1
+                 },
+              2: {
+                 id: 2,
+                 name: "Exercise",
+                 user_id: 1
+                 },
+              3: {
+                 id: 3,
+                 name: "Shows",
+                 user_id: 1
                  }
+              }
             }
