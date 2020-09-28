@@ -8,6 +8,13 @@
                  }
               },
     entities: {
+        users: {
+                   1: {
+                      id: 1,
+                      username: justin.meyer,
+                      email: justin.meyer@appacademy.io
+                      }
+               }
         notebooks: {
                    1: {
                       id: 1,
