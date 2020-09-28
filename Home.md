@@ -1,6 +1,7 @@
 # EverQuote
 
 Inspired by evernote.com, EverQuote is a site that allows users to create and organize notes.
+[Todo: link evernote.com and EverQuote]
 
 ## EverQuote Wiki
 - [Backend Routes](https://github.com/djwilki/EverQuote/wiki/Backend-Routes)
